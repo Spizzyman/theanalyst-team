@@ -16,6 +16,9 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://theanalyst-team.vercel.app"),
+  // Draft phase: keep out of search results. Remove this line at launch.
+  robots: { index: false, follow: false },
   title: "TheAnalyst Team | Statistical Analysis and Research Analytics",
   description:
     "Statistical analysis, interpretation and guidance for undergraduate and postgraduate research, academic competitions and business intelligence.",
