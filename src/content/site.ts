@@ -14,3 +14,9 @@ export function whatsappUrl(message?: string): string {
   const base = `https://wa.me/${site.whatsappNumber}`;
   return message ? `${base}?text=${encodeURIComponent(message)}` : base;
 }
+
+export const hero = {
+  headline: "Statistical analysis you can understand and explain",
+  subheadline:
+    "Statistical analysis, interpretation and guidance for undergraduate and postgraduate research, academic competitions and business decisions.",
+} as const;
