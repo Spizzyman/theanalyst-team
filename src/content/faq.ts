@@ -30,14 +30,16 @@ export const faq: readonly FaqItem[] = [
   {
     id: "revisions",
     question: "What happens if my supervisor asks for changes?",
-    answer: "Pending team confirmation (V-02).",
-    status: "pending",
+    answer:
+      "Share your supervisor's feedback with us on WhatsApp. Reasonable corrections to the analysis we delivered are included. Changes that go beyond the agreed scope are quoted separately.",
+    status: "approved",
   },
   {
     id: "payment",
     question: "How does payment work?",
-    answer: "Pending team confirmation (V-09, Q-08).",
-    status: "pending",
+    answer:
+      "A commitment deposit is paid to begin the work. The balance is paid on final delivery and review.",
+    status: "approved",
   },
 ];
 
