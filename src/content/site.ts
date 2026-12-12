@@ -20,3 +20,15 @@ export const hero = {
   subheadline:
     "Statistical analysis, interpretation and guidance for undergraduate and postgraduate research, academic competitions and business decisions.",
 } as const;
+
+export const contact = {
+  email: "thedataanalystteam@gmail.com",
+  phoneDisplay: "+234 808 852 9208",
+  xHandle: "@TheAnalystTeam_",
+  xUrl: "https://x.com/TheAnalystTeam_",
+} as const;
+
+export const brandStatement =
+  "Every number tells a story, it takes us to tell it.";
+
+export const copyrightYear = 2026;
