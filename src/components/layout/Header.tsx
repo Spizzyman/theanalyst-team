@@ -1,6 +1,7 @@
 import { navLinks } from "@/content/site";
 import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { Container } from "./Container";
+import { MobileMenu } from "./MobileMenu";
 import { Wordmark } from "./Wordmark";
 
 export function Header() {
@@ -22,7 +23,10 @@ export function Header() {
             ))}
           </ul>
         </nav>
-        <WhatsAppButton />
+        <div className="hidden md:block">
+          <WhatsAppButton />
+        </div>
+        <MobileMenu />
       </Container>
     </header>
   );
