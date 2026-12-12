@@ -1,6 +1,6 @@
 export default function Home() {
   return (
-    <main className="mx-auto w-full max-w-3xl px-6 py-16">
+    <main id="main" className="mx-auto w-full max-w-3xl px-6 py-16">
       <p className="font-heading text-2xl font-bold text-navy">
         <span className="text-cyan">The</span>Analyst Team
       </p>
