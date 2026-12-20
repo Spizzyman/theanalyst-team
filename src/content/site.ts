@@ -5,6 +5,7 @@ export const site = {
 
 // Only list sections that exist on the page at launch.
 export const navLinks = [
+  { href: "#who-we-are", label: "Who We Are" },
   { href: "#services", label: "Services & Pricing" },
   { href: "#faq", label: "FAQ" },
 ] as const;
