@@ -22,12 +22,6 @@ export const faq: readonly FaqItem[] = [
     status: "approved",
   },
   {
-    id: "software",
-    question: "Which software do you use?",
-    answer: "We carry out analysis in SPSS, R and Python.",
-    status: "approved",
-  },
-  {
     id: "revisions",
     question: "What happens if my supervisor asks for changes?",
     answer:
@@ -39,7 +33,7 @@ export const faq: readonly FaqItem[] = [
     question: "How does payment work?",
     answer:
       "A commitment deposit is paid to begin the work. The balance is paid on final delivery and review.",
-    status: "approved",
+    status: "pending",
   },
 ];
 
