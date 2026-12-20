@@ -1,9 +1,25 @@
+export type TeamLinks = {
+  github?: string;
+  linkedin?: string;
+  website?: string;
+  credly?: string;
+};
+
 export type TeamMember = {
   id: string;
   name: string;
   role: string;
   focus: readonly string[];
+  // Add a full https:// URL to show the link. Empty means nothing is rendered.
+  links: TeamLinks;
 };
+
+export const teamLinkLabels = {
+  github: "GitHub",
+  linkedin: "LinkedIn",
+  website: "Website",
+  credly: "Credly",
+} as const;
 
 export const teamIntro =
   "TheAnalyst Team was founded on 10 December 2024 by Mosopefoluwa Adedeji and Oluwole Gaius.";
@@ -20,6 +36,7 @@ export const team: readonly TeamMember[] = [
       "Business intelligence and dashboards (Power BI, Excel)",
       "Academic and empirical reporting",
     ],
+    links: {},
   },
   {
     id: "oluwole",
@@ -31,6 +48,10 @@ export const team: readonly TeamMember[] = [
       "Python (Pandas, NumPy)",
       "Web development (React, Next.js, TypeScript)",
     ],
+    links: {
+      github: "https://github.com/gaiuso33", 
+      credly: "https://www.credly.com/users/oluwole-gaius",
+    },
   },
   {
     id: "benedicta",
@@ -42,5 +63,6 @@ export const team: readonly TeamMember[] = [
       "Customer support",
       "Brand communications",
     ],
+    links: {},
   },
 ];
