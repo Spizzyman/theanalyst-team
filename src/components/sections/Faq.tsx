@@ -22,7 +22,7 @@ export function Faq() {
         <div className="mt-10 max-w-3xl border-t border-slate/15">
           {publishedFaq.map((item) => (
             <details key={item.id} className="group border-b border-slate/15">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 py-5 font-heading text-lg font-semibold text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy [&::-webkit-details-marker]:hidden">
+              <summary className="flex cursor-pointer list-none underline-offset-4 hover:underline items-center justify-between gap-4 py-5 font-heading text-lg font-semibold text-navy focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-navy [&::-webkit-details-marker]:hidden">
                 {item.question}
                 <span
                   aria-hidden="true"

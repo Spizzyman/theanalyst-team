@@ -28,7 +28,7 @@ export function Services() {
           {services.map((service) => (
             <article
               key={service.id}
-              className={`flex flex-col border-2 bg-white p-6 ${
+              className={`flex flex-col border-2 bg-white p-6 transition duration-200 hover:-translate-y-1 hover:border-navy hover:shadow-md motion-reduce:transition-none motion-reduce:hover:translate-y-0 ${
                 service.featured ? "border-navy" : "border-slate/10"
               }`}
             >

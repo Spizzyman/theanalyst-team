@@ -12,3 +12,9 @@
   --font-sans: var(--font-inter);
   --font-heading: var(--font-montserrat);
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}

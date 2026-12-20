@@ -24,7 +24,7 @@ export function WhoWeAre() {
           {team.map((member) => (
             <article
               key={member.id}
-              className="border border-slate/10 bg-white p-6"
+              className="border border-slate/10 bg-white p-6 transition duration-200 hover:-translate-y-1 hover:border-navy hover:shadow-md motion-reduce:transition-none motion-reduce:hover:translate-y-0"
             >
               <h3 className="font-heading text-xl font-bold text-navy">
                 {member.name}
