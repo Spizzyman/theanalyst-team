@@ -36,7 +36,11 @@ export const team: readonly TeamMember[] = [
       "Business intelligence and dashboards (Power BI, Excel)",
       "Academic and empirical reporting",
     ],
-    links: {},
+    links: {
+      linkedin: 'https://www.linkedin.com/in/spizzytheanalyst',
+      github: 'https://github.com/Spizzyman',
+      website: 'https://portfolio-five-plum-fnkhu1yv3j.vercel.app'
+    },
   },
   {
     id: "oluwole",
@@ -51,6 +55,7 @@ export const team: readonly TeamMember[] = [
     links: {
       github: "https://github.com/gaiuso33", 
       credly: "https://www.credly.com/users/oluwole-gaius",
+      website: "https://gaiuso33.github.io/Gaius-portfolio/"
     },
   },
   {
@@ -63,6 +68,6 @@ export const team: readonly TeamMember[] = [
       "Customer support",
       "Brand communications",
     ],
-    links: {},
+    links: { linkedin: "https://www.linkedin.com/in/benedicta-tonyin-25b3b0361?utm_source=share_via&utm_content=profile&utm_medium=member_android"},
   },
 ];
