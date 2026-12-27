@@ -39,7 +39,7 @@ export const team: readonly TeamMember[] = [
     links: {
       linkedin: 'https://www.linkedin.com/in/spizzytheanalyst',
       github: 'https://github.com/Spizzyman',
-      website: 'https://portfolio-five-plum-fnkhu1yv3j.vercel.app'
+      website: 'https://mosopefoluwaadedeji.vercel.app'
     },
   },
   {
@@ -60,7 +60,7 @@ export const team: readonly TeamMember[] = [
   },
   {
     id: "benedicta",
-    name: "Benedicta",
+    name: "Tonyin Benedicta",
     role: "Operations & Media Lead",
     focus: [
       "Client onboarding and communication",
